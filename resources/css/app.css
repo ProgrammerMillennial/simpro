@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "flowbite/plugin";
+
+@source "../views";
+@source "../js";
+@source "../../node_modules/flowbite";
